@@ -6,11 +6,11 @@
 
 ## 2. 关键证据
 
-1. [aesthetic-charter-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/aesthetic-charter-v1.md)
-2. [stage2-backend-architecture-migration-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage2-backend-architecture-migration-v1.md)
-3. [stage2-ui-ux-spec-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage2-ui-ux-spec-v1.md)
-4. [stage2-test-plan-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage2-test-plan-v1.md)
-5. [gate-b-implementation-blueprint-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/gate-b-implementation-blueprint-v1.md)
+1. [aesthetic-charter-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/aesthetic-charter-v1.md)
+2. [stage2-backend-architecture-migration-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage2-backend-architecture-migration-v1.md)
+3. [stage2-ui-ux-spec-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage2-ui-ux-spec-v1.md)
+4. [stage2-test-plan-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage2-test-plan-v1.md)
+5. [gate-b-implementation-blueprint-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/gate-b-implementation-blueprint-v1.md)
 
 ## 3. 改动清单
 

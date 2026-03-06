@@ -6,10 +6,10 @@
 
 ## 2. 关键证据
 
-1. [stage4-deployment-handbook.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage4-deployment-handbook.md)
-2. [stage4-rollback-handbook.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage4-rollback-handbook.md)
-3. [final-delivery-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/final-delivery-report.md)
-4. [gate-c-quality-freeze-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/gate-c-quality-freeze-report.md)
+1. [stage4-deployment-handbook.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage4-deployment-handbook.md)
+2. [stage4-rollback-handbook.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage4-rollback-handbook.md)
+3. [final-delivery-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/final-delivery-report.md)
+4. [gate-c-quality-freeze-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/gate-c-quality-freeze-report.md)
 
 ## 3. 改动清单
 

@@ -6,10 +6,10 @@
 
 ## 0. 关口B输入文档
 
-1. 后端架构与迁移：[stage2-backend-architecture-migration-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage2-backend-architecture-migration-v1.md)
-2. UI/UX规范：[stage2-ui-ux-spec-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage2-ui-ux-spec-v1.md)
-3. 测试计划：[stage2-test-plan-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage2-test-plan-v1.md)
-4. 审美宪章：[aesthetic-charter-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/aesthetic-charter-v1.md)
+1. 后端架构与迁移：[stage2-backend-architecture-migration-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage2-backend-architecture-migration-v1.md)
+2. UI/UX规范：[stage2-ui-ux-spec-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage2-ui-ux-spec-v1.md)
+3. 测试计划：[stage2-test-plan-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage2-test-plan-v1.md)
+4. 审美宪章：[aesthetic-charter-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/aesthetic-charter-v1.md)
 
 ## 1. 目标架构
 
@@ -89,7 +89,7 @@
 
 ## 5. UI/UX实施规范（绑定审美宪章）
 
-- 强制遵循：[aesthetic-charter-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/aesthetic-charter-v1.md)
+- 强制遵循：[aesthetic-charter-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/aesthetic-charter-v1.md)
 - 当前已落地（迭代1）：
   - 上下文芯片带（模式/作用域/来源）
   - 斜杠命令提示

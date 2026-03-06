@@ -7,9 +7,9 @@
 ## 2. 关键证据
 
 - 迭代报告：
-  - [stage3-iteration1-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage3-iteration1-report.md)
-  - [stage3-iteration2-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage3-iteration2-report.md)
-  - [stage3-iteration3-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/stage3-iteration3-report.md)
+  - [stage3-iteration1-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage3-iteration1-report.md)
+  - [stage3-iteration2-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage3-iteration2-report.md)
+  - [stage3-iteration3-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/stage3-iteration3-report.md)
 - 关键代码：
   - [ProjectDetail.tsx](/Users/wali/productflow-final-main/productflow-showcase/client/src/pages/ProjectDetail.tsx)
   - [routers.ts](/Users/wali/productflow-final-main/productflow-showcase/server/routers.ts)
@@ -39,4 +39,4 @@
 
 ## 6. 是否达到关口通过条件
 
-是。关口C：**通过**（详见 [gate-c-quality-freeze-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/gate-c-quality-freeze-report.md)）。
+是。关口C：**通过**（详见 [gate-c-quality-freeze-report.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/gate-c-quality-freeze-report.md)）。

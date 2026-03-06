@@ -3,8 +3,8 @@
 - 日期：2026-03-05
 - 负责人：总外力
 - 对齐文档：
-  - [aesthetic-charter-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/aesthetic-charter-v1.md)
-  - [gate-b-implementation-blueprint-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/gate-b-implementation-blueprint-v1.md)
+  - [aesthetic-charter-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/aesthetic-charter-v1.md)
+  - [gate-b-implementation-blueprint-v1.md](/Users/wali/productflow-final-main/productflow-showcase/docs/release-prep/archive/gate-b-implementation-blueprint-v1.md)
 
 ## 1. 改动清单（实现）
 
